@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Laborator 6</title>
+	</head>
+
+	<body>
+		<h1>Nume:Glodan</h1>
+                <h2>Prenume:Andrei</h2>
+                <h3>E-mail:andreiglodan2006@gmail.com</h3>
+                <img width=500 src="41jLBhDISxL.png"
+                <br>
+                <h4>Asteptari legate de educatie:Sa am profesori care explica clar si ne incurajeaza</h4>
+         <head>
+            <style>
+               body {
+                 background-color:gray;
+                 }
+             </style>
+              </head>	 
+                   <head>
+                   <style>
+                   img {
+                      width: 200px;         
+                  border-radius: 50%;     
+                        object-fit: cover; 
+                                   }
+                            </style>
+                          </head>
+						  <head>
+<meta charset="UTF-8">
+<title>Listă încadrată</title>
+<style>
+ul {
+  list-style-type: none;   /* Scoate bulinele */
+  padding: 0;
+}
+
+li {
+  border:2px ;  
+  border-radius: 8px;   
+  padding: 10px;           
+  margin-bottom: 10px;      
+  background-color: #f2f2f2; 
+  transition: 0.3s;         
+}
+
+li:hover {
+  background-color: #dcdcdc; 
+  transform: scale(1.02);   
+}
+</style>
+</head>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centrare Verticală și Orizontală</title>
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            justify-content: center; /* Centrează pe orizontală */
+            align-items: center;     /* Centrează pe verticală */
+            flex-direction: column;  /* Aranjează elementele într-o coloană */
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+            border: 1px solid #000;
+            padding: 20px;
+        }
+
+        .container p {
+            margin: 10px 0; /* Adaugă un spațiu între paragrafe */
+        }
+    </style>
+</head>
+</html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logo-uri pe aceeași linie</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #f8f8f8;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center; /* centrează containerul pe orizontală */
+            align-items: center;     /* centrează pe verticală (opțional) */
+            height: 100vh;           /* înălțimea completă a paginii */
+        }
+
+        .logos {
+            display: flex;           /* pune toate imaginile pe o linie */
+            gap: 30px;               /* spațiu între logo-uri */
+            align-items: center;     /* aliniază vertical imaginile */
+        }
+
+        .logos img {
+            width: 85px;
+            height: auto;
+            border: none;            /* elimină border-ul */
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .logos img:hover {
+            transform: scale(1.1);   /* efect mic de zoom la hover */
+        }
+    </style>
+</head>
+<body>
+    <div class="logos">
+        <a href="https://www.facebook.com" target="_blank"><img src="facebook_logo_icon_225643.png" alt="Logo 1"></a>
+        <a href="https://www.twitter.com" target="_blank"><img src="hd-square-twitter-button-icon-png-7017516950551447u17aee6vo.png" alt="Logo 2"></a>
+		<a href="https://www.instagram.com/" target="_blank"><img src="png-clipart-instagram-logo-icon-others-text-photography.png" alt="Logo 3"></a>
+    </div>
+</body>
+</html>
+<h1 id="nume">Student</h1>
+<img id="profil" src="" alt="Profil Andrei">
+<div class="section" id="educatie">
+  <h2>Educație</h2>
+  <p>Student la Facultatea de Electronica,Telecomunicatii si Tehnologia Informatiei.</p>
+</div>
+
+<div class="section" id="pasiuni">
+  <h2>Pasiuni</h2>
+  <p>Îmi place să călătoresc .</p>
+</div>
+
+<button onclick="altaViata()">Alta viață</button>
+<script>
+let schimbat = false; // pentru a ști dacă am schimbat deja pagina
+
+function altaViata() {
+  if (!schimbat) {
+    // 🔹 1. Modifică numele cu funcția și locul de muncă visat
+    document.getElementById("nume").innerText = "Student";
+
+    // 🔹 2. Modifică conținutul secțiunilor educație/pasiuni
+    document.getElementById("educatie").innerHTML = `
+      <h2>Experiență</h2>
+      <p>Vreau sa ajung intr-o companie mare de telecomunicatii din alta tara.</p>
+    `;
+    document.getElementById("pasiuni").innerHTML = `
+      <h2>Realizări</h2>
+      <p>Am intrat in diferite activitati extrascolare.</p>
+    `;
+
+    // 🔹 3. Modifică imaginea de profil
+    document.getElementById("profil").src = "profil_alternativ.jpg";
+
+    // 🔹 4. Modifică stilul paginii (fundal și culoare text)
+    document.body.style.backgroundColor = "#1a1a2e";
+    document.body.style.color = "#e6e6e6";
+
+    // 🔹 5. Modifică stilul imaginii (opacitate și margine)
+    const img = document.getElementById("profil");
+    img.style.opacity = "0.8";
+    img.style.border = "5px solid #00b4d8";
+
+    // 🔹 6. Modifică textul butonului
+    document.querySelector("button").innerText = "Revenire";
+
+    schimbat = true;
+  } else {
+    // 🔹 Revine la versiunea inițială
+    document.getElementById("nume").innerText = "Student";
+    document.getElementById("educatie").innerHTML = `
+      <h2>Educație</h2>
+      <p>Student la Facultatea de Electronica,Telecomunicatii si Tehnologia Informatiei .</p>
+    `;
+    document.getElementById("pasiuni").innerHTML = `
+      <h2>Pasiuni</h2>
+      <p>Îmi place să călătoresc .</p>
+    `;
+    document.getElementById("profil").src = "profil_initial.jpg";
+
+    document.body.style.backgroundColor = "#e6f2ff";
+    document.body.style.color = "#333";
+
+    const img = document.getElementById("profil");
+    img.style.opacity = "1";
+    img.style.border = "3px solid #333";
+
+    document.querySelector("button").innerText = "Alta viață";
+
+    schimbat = false;
+  }
+}
+</script>
+
+
+						  <head>
+                <table>
+                     <tr>
+                             <th>Disciplina</th>
+                             <br>
+                             <th>An</th>
+                             <br>
+                             <th>Link</th>
+                     </tr>
+                     
+                     <tr>
+                             <th>Informatica Aplicata</th>
+                             <th>1</th>
+                             <th> <a href="https://etti.utcluj.ro/files/Acasa/Site/FiseDisciplina/EaRo/06.pdf">Link1</Informatica Aplicata</
+                     </tr>
+
+                     <tr>
+                             <th>Sport</th>
+                             <th>1</th>
+                             <th> <a href="https://etti.utcluj.ro/files/Acasa/Site/FiseDisciplina/EaRo/07.pdf">Link1</Sport</
+                   </tr>
+                    
+                     <tr>
+                             <th>Fizica</th>
+                             <th>1</th>
+                             <th> <a href="https://etti.utcluj.ro/files/Acasa/Site/FiseDisciplina/EaRo/03.pdf">Link1</Fizica</
+                    </tr>
+					
+
+
+ 
+</table>
+<p>Hobby-uri:
+<ul>
+<li>Fotbal</li>
+<li>Sala</li>
+<li>Condus</li>
+</ul>
+</p>
+                   
+	</body>
+</html>
